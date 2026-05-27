@@ -1,0 +1,24 @@
+Retail Analytics Data Platform
+
+CSV Dataset
+↓
+
+transform.py
+↓
+
+orders_clean.parquet
+↓
+
+quality_check.py
+↓
+
+aggregate_orders.py
+↓
+
+kpi_report.py
+↓
+
+pipeline_runner.py
+↓
+
+Business Outputs
