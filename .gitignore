@@ -1,0 +1,9 @@
+data/
+
+output/
+
+__pycache__/
+
+*.parquet
+
+*.csv
